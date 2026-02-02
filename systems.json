@@ -1,0 +1,502 @@
+"NC 60 STH Scorrevole": {
+      "type": "scorrevole",
+      "frame": {
+        "code": "TM 2647",
+        "fL": "L+40",
+        "fH": "H+40",
+        "cenC": "TM 2638",
+        "cenF": "H-75"
+      },
+      "tech": {
+        "profW": 64.8,
+        "pitch": 0
+      },
+      "configs": {
+        "2": {
+          "sash": "TM 4214",
+          "fSL": "L/2-7",
+          "fSH": "H-75",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "L/2-111.6",
+          "glassH": "H-179.6"
+        },
+        "3": {
+          "sash": "TM 4214",
+          "fSL": "L/3+18.13",
+          "fSH": "H-75",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "L/3-86.6",
+          "glassH": "H-179.6"
+        },
+        "4": {
+          "sash": "TM 4214",
+          "fSL": "",
+          "fSH": "H-75",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "",
+          "glassH": "H-179.6"
+        }
+      }
+    },
+    "All.co Export 56 TT": {
+      "type": "battente",
+      "frame": {
+        "code": "VZ 56704",
+        "fL": "L",
+        "fH": "H",
+        "cenC": "VZ 56714",
+        "cenF": "H-118"
+      },
+      "tech": {
+        "profW": 56,
+        "pitch": 0
+      },
+      "configs": {
+        "1": {
+          "sash": "VZ 56749",
+          "fSL": "L-50",
+          "fSH": "H-50",
+          "stop": "VZ 5063",
+          "fGL": "L-188",
+          "fGH": "H-188",
+          "glassL": "L-156",
+          "glassH": "H-156"
+        },
+        "2": {
+          "sash": "VZ 56749",
+          "fSL": "(L-54.5)/2",
+          "fSH": "H-50",
+          "stop": "VZ 5063",
+          "fGL": "((L-54.5)/2)-138",
+          "fGH": "H-188",
+          "glassL": "((L-54.5)/2)-106",
+          "glassH": "H-156"
+        }
+      }
+    },
+    "Planet 62 UP": {
+      "type": "battente",
+      "frame": {
+        "code": "UP 61802",
+        "fL": "L+44",
+        "fH": "H+44",
+        "cenC": "UP 61713",
+        "cenF": "H-114"
+      },
+      "tech": {
+        "profW": 70,
+        "pitch": 0
+      },
+      "configs": {
+        "1": {
+          "sash": "UP 61812",
+          "fSL": "L-44",
+          "fSH": "H-44",
+          "stop": "PL 1425",
+          "fGL": "L-182",
+          "fGH": "H-138",
+          "glassL": "L-148",
+          "glassH": "H-148"
+        },
+        "2": {
+          "sash": "UP 61812",
+          "fSL": "(L/2)-24.5",
+          "fSH": "H-44",
+          "stop": "PL 1525",
+          "fGL": "(L/2)-162.5",
+          "fGH": "H-182",
+          "glassL": "(L/2)-128.5",
+          "glassH": "H-148",
+          "cenC": "UP 61713"
+        },
+        "3": {
+          "sash": "UP 61812",
+          "fSL": "(L/3)-18",
+          "fSH": "H-44",
+          "stop": "PL 1525",
+          "fGL": "(L/3)-156",
+          "fGH": "H-182",
+          "glassL": "(L/3)-122",
+          "glassH": "H-148",
+          "cenC": "UP 61713"
+        },
+        "4": {
+          "sash": "UP 61877",
+          "fSL": "(L/4)-14.75",
+          "fSH": "H-44",
+          "stop": "PL 1425",
+          "fGL": "(L/4)-152.75",
+          "fGH": "H-182",
+          "glassL": "(L/4)-119",
+          "glassH": "H-148",
+          "cenC": "UP 61813"
+        }
+      }
+    },
+    "Persiana Orientabile": {
+      "type": "persiana",
+      "frame": {
+        "code": "NC 0818",
+        "fL": "L+50",
+        "fH": "H+50",
+        "cenC": "NC 0817",
+        "cenF": "H-102"
+      },
+      "tech": {
+        "profW": 68.5,
+        "pitch": 55
+      },
+      "configs": {
+        "1": {
+          "sash": "NC 0821",
+          "fSL": "L-38",
+          "fSH": "H-38",
+          "stop": "LAM",
+          "fGL": "L-190",
+          "fGH": "H-175",
+          "glassL": "",
+          "glassH": ""
+        },
+        "2": {
+          "sash": "NC 0821",
+          "fSL": "L/2-22",
+          "fSH": "H-38",
+          "stop": "LAM",
+          "fGL": "L/2-174",
+          "fGH": "H-175",
+          "glassL": "0",
+          "glassH": "0"
+        },
+        "3": {
+          "sash": "NC 0821",
+          "fSL": "",
+          "fSH": "H-38",
+          "stop": "",
+          "fGL": "",
+          "fGH": "H-175",
+          "glassL": "",
+          "glassH": ""
+        },
+        "4": {
+          "sash": "NC 0821",
+          "fSL": "",
+          "fSH": "H-38",
+          "stop": "",
+          "fGL": "",
+          "fGH": "H-175",
+          "glassL": "",
+          "glassH": ""
+        }
+      }
+    },
+    "Sirio 530 Battente": {
+      "type": "battente",
+      "frame": {
+        "code": "MG 5302",
+        "fL": "L-50",
+        "fH": "H-50",
+        "cenC": "MG 5309",
+        "cenF": "H-115"
+      },
+      "tech": {
+        "profW": 67,
+        "pitch": 0
+      },
+      "configs": {
+        "1": {
+          "sash": "MG 5350",
+          "fSL": "L-45",
+          "fSH": "H-45",
+          "stop": "MG 4532",
+          "fGL": "L-136",
+          "fGH": "H-180",
+          "glassL": "L-148",
+          "glassH": "H-148"
+        },
+        "2": {
+          "sash": "MG 5350",
+          "fSL": "(L/2)-25",
+          "fSH": "H-45",
+          "stop": "MG 4532",
+          "fGL": "L/2-116",
+          "fGH": "H-180",
+          "glassL": "L/2-128",
+          "glassH": "H-148"
+        }
+      }
+    },
+    "Zanzariera Scorrimento": {
+      "type": "zanzariera",
+      "frame": {
+        "code": "PZ 21008",
+        "fL": "L",
+        "fH": "H",
+        "cenC": "",
+        "cenF": ""
+      },
+      "tech": {
+        "profW": 30.5,
+        "pitch": 0
+      },
+      "configs": {
+        "1": {
+          "sash": "PZ 21001",
+          "fSL": "L",
+          "fSH": "H",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "0",
+          "glassH": "0"
+        },
+        "2": {
+          "sash": "PZ 21001",
+          "fSL": "L/2-7.5",
+          "fSH": "H-45",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "",
+          "glassH": ""
+        },
+        "3": {
+          "sash": "PZ 21001",
+          "fSL": "L/3+4.6",
+          "fSH": "H-45",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "",
+          "glassH": ""
+        },
+        "4": {
+          "sash": "PZ 21001",
+          "fSL": "L/4+4",
+          "fSH": "H-45",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "",
+          "glassH": ""
+        }
+      }
+    },
+    "ALL.CO SMALL 30": {
+      "type": "battente",
+      "frame": {
+        "code": "VZ SM002",
+        "fL": "L+35",
+        "fH": "H+35",
+        "cenC": "VZ SM005",
+        "cenF": "H-92"
+      },
+      "tech": {
+        "profW": 52,
+        "pitch": 0
+      },
+      "configs": {
+        "1": {
+          "sash": "VZ SM003",
+          "fSL": "L-38",
+          "fSH": "H-38",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "L-126",
+          "glassH": "H-126"
+        },
+        "2": {
+          "sash": "VZ SM003",
+          "fSL": "L/2-21.5",
+          "fSH": "H-38",
+          "stop": "",
+          "fGL": "",
+          "fGH": "",
+          "glassL": "L/2-109.5",
+          "glassH": "H-126"
+        }
+      }
+    },
+    "TEST CLOUD: Domal 65": {
+      "type": "battente",
+      "frame": {
+        "code": "D-1234",
+        "fL": "L",
+        "fH": "H"
+      },
+      "tech": {
+        "profW": 65,
+        "pitch": 0
+      },
+      "configs": {
+        "1": {
+          "sash": "D-5678",
+          "fSL": "L-58",
+          "fSH": "H-58",
+          "stop": "D-99",
+          "fGL": "L-180",
+          "fGH": "H-180",
+          "glassL": "L-160",
+          "glassH": "H-160"
+        }
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": 1769986784097,
+      "client": "Senza Nome",
+      "L": 1200,
+      "H": 1400,
+      "qty": 1,
+      "config": {
+        "anteCount": 2,
+        "anteData": [
+          {
+            "type": "standard",
+            "openSide": "sx",
+            "hasHandle": false,
+            "isOpaque": false,
+            "traversi": []
+          },
+          {
+            "type": "standard",
+            "openSide": "dx",
+            "hasHandle": true,
+            "isOpaque": false,
+            "traversi": []
+          }
+        ],
+        "hasRifilo": false,
+        "sysName": "NC 60 STH Scorrevole",
+        "sopraluce": true,
+        "sopraH": 300,
+        "sottoluce": true,
+        "sottoH": 300,
+        "type": "scorrevole"
+      },
+      "sysName": "NC 60 STH Scorrevole",
+      "dist": {
+        "p": [
+          {
+            "c": "TM 2647",
+            "d": "Telaio H",
+            "m": 1240,
+            "q": 2
+          },
+          {
+            "c": "TM 2647",
+            "d": "Telaio V",
+            "m": 1440,
+            "q": 2
+          },
+          {
+            "c": "TR 303/T",
+            "d": "Traverso Telaio (Sopraluce)",
+            "m": 1240,
+            "q": 1
+          },
+          {
+            "c": "TR 303/T",
+            "d": "Traverso Telaio (Sottoluce)",
+            "m": 1240,
+            "q": 1
+          },
+          {
+            "c": "TM 4214",
+            "d": "Anta H",
+            "m": 593,
+            "q": 4
+          },
+          {
+            "c": "TM 4214",
+            "d": "Anta V",
+            "m": 625,
+            "q": 4
+          },
+          {
+            "c": "Fermavetro",
+            "d": "Fermavetro Fisso H",
+            "m": 1070,
+            "q": 2
+          },
+          {
+            "c": "Fermavetro",
+            "d": "Fermavetro Fisso V",
+            "m": 170,
+            "q": 2
+          },
+          {
+            "c": "Fermavetro",
+            "d": "Fermavetro Fisso H",
+            "m": 1070,
+            "q": 2
+          },
+          {
+            "c": "Fermavetro",
+            "d": "Fermavetro Fisso V",
+            "m": 170,
+            "q": 2
+          },
+          {
+            "c": "TM 2638",
+            "d": "Labirinto Centr.",
+            "m": 625,
+            "q": 2
+          }
+        ],
+        "a": [
+          {
+            "d": "Tappi Labirinto",
+            "q": 1,
+            "u": "cp"
+          },
+          {
+            "d": "Kit Carrelli",
+            "q": 2,
+            "u": "kit"
+          },
+          {
+            "d": "Chiusura",
+            "q": 2,
+            "u": "pz"
+          },
+          {
+            "d": "Spazzolino",
+            "q": 14,
+            "u": "mt"
+          },
+          {
+            "d": "Squadrette Telaio",
+            "q": 4,
+            "u": "pz"
+          },
+          {
+            "d": "Squadrette Anta",
+            "q": 8,
+            "u": "pz"
+          },
+          {
+            "d": "Kit Carrelli (cp)",
+            "q": 2,
+            "u": "pz"
+          },
+          {
+            "d": "Maniglia Incasso (cp)",
+            "q": 2,
+            "u": "pz"
+          }
+        ],
+        "v": "488 x 520 (2 pz) | SOPRA: 1070x170 (1 pz) | SOTTO: 1070x170 (1 pz)"
+      }
+    }
+  ],
+  "timestamp": "2026-02-02T00:21:12.943Z",
+  "version": "22.0"
+}
